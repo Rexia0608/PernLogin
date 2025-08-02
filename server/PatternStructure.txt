@@ -1,0 +1,31 @@
+my-app/
+│
+├── src/
+│   ├── config/            # Configuration files (e.g., env, DB config)
+│   │   └── index.js
+│   │
+│   ├── controllers/       # Route handler logic
+│   │   └── user.controller.js
+│   │
+│   ├── middlewares/       # Custom middleware
+│   │   └── error.middleware.js
+│   │
+│   ├── models/            # Mongoose or Sequelize models
+│   │   └── user.model.js
+│   │
+│   ├── routes/            # Route definitions
+│   │   └── user.routes.js
+│   │
+│   ├── services/          # Business logic
+│   │   └── user.service.js
+│   │
+│   ├── utils/             # Utility functions
+│   │   └── logger.js
+│   │
+│   ├── app.js             # Initializes Express app
+│   └── server.js          # Entry point of the application
+│
+├── .env                   # Environment variables
+├── .gitignore
+├── package.json
+└── README.md
